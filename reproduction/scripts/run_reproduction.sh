@@ -3,7 +3,7 @@
 # Protocol (as in the paper): MVTec AD is tested with the checkpoint trained on VisA,
 # VisA is tested with the checkpoint trained on MVTec AD. 0-shot: seed 10; 1/2/4-shot: seeds 10 20 30.
 #
-#   GPU=0 DATA_ROOT=./data CKPT_ROOT=./adaptclip_checkpoints bash reproduction/scripts/run_reproduction.sh
+#   GPU=0 DATA_ROOT=./data CKPT_ROOT=./adaptclip_checkpoints bash reproduction/scripts/run_reproduction.sh   (add SMOKE=1 for a quick check)
 set -u
 GPU=${GPU:-0}
 DATA_ROOT=${DATA_ROOT:-./data}
@@ -24,6 +24,8 @@ run_one () {  # test_dataset train_dataset shot seed
   eval "$cmd" > "$log" 2>&1
 }
 
+# SMOKE=1: only the MVTec AD zero-shot run (about 7 minutes), to check that the installation works.
+if [ "${SMOKE:-0}" = 1 ]; then run_one mvtec visa 0 10; echo ALL_DONE; exit 0; fi
 for pair in "mvtec visa" "visa mvtec"; do
   set -- $pair; td=$1; trd=$2
   run_one $td $trd 0 10
