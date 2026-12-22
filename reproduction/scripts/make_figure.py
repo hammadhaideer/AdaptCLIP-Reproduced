@@ -16,5 +16,5 @@ for ax, metric, title in zip(axes, ("I-AUROC", "P-AP"), ("Image-level AUROC (%)"
             items.append((f"{name}\n{shot}-shot", float(r["paper"]), float(r["mine"]), float(r["std"]) if r["std"] else None))
     F.panel(ax, items, title, 20 if metric == "P-AP" else 75)
 F.finish(fig, axes, "AdaptCLIP", "Protocol: released adapters, MVTec AD tested with VisA-trained and VisA with MVTec-trained adapters; few-shot = mean over seeds 10/20/30 (bars: std), zero-shot = seed 10. Paper: AAAI 2026 Tab. 1/2.",
-         os.path.join(ROOT, "figures", "results.png"))
+         os.path.join(ROOT, "..", "figures", "results.png"))
 print("saved")

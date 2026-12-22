@@ -17,3 +17,4 @@ pointad/
 
 # keep reproduction figures (tracked)
 !reproduction/figures/*.png
+!figures/*.png
