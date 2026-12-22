@@ -1,0 +1,2692 @@
+{
+ "mvtec|0|10": {
+  "per_class": {
+   "bottle": {
+    "I-AUROC": 90.7,
+    "I-AP": 97.1,
+    "I-F1max": 90.8,
+    "P-AUROC": 92.4,
+    "P-AP": 60.3,
+    "P-F1max": 56.4,
+    "P-AUPRO": 85.0
+   },
+   "cable": {
+    "I-AUROC": 83.6,
+    "I-AP": 89.9,
+    "I-F1max": 82.5,
+    "P-AUROC": 76.6,
+    "P-AP": 15.6,
+    "P-F1max": 24.7,
+    "P-AUPRO": 71.6
+   },
+   "capsule": {
+    "I-AUROC": 95.2,
+    "I-AP": 99.0,
+    "I-F1max": 95.0,
+    "P-AUROC": 95.8,
+    "P-AP": 35.4,
+    "P-F1max": 40.2,
+    "P-AUPRO": 92.7
+   },
+   "carpet": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.2,
+    "P-AP": 68.2,
+    "P-F1max": 67.2,
+    "P-AUPRO": 97.9
+   },
+   "grid": {
+    "I-AUROC": 98.9,
+    "I-AP": 99.5,
+    "I-F1max": 97.3,
+    "P-AUROC": 97.4,
+    "P-AP": 27.5,
+    "P-F1max": 39.7,
+    "P-AUPRO": 88.6
+   },
+   "hazelnut": {
+    "I-AUROC": 94.8,
+    "I-AP": 97.0,
+    "I-F1max": 92.4,
+    "P-AUROC": 97.6,
+    "P-AP": 51.0,
+    "P-F1max": 53.7,
+    "P-AUPRO": 91.8
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 99.5,
+    "P-AUROC": 99.1,
+    "P-AP": 27.9,
+    "P-F1max": 43.7,
+    "P-AUPRO": 97.8
+   },
+   "metal_nut": {
+    "I-AUROC": 93.7,
+    "I-AP": 98.3,
+    "I-F1max": 94.7,
+    "P-AUROC": 76.5,
+    "P-AP": 27.6,
+    "P-F1max": 34.5,
+    "P-AUPRO": 73.3
+   },
+   "pill": {
+    "I-AUROC": 86.8,
+    "I-AP": 97.0,
+    "I-F1max": 93.9,
+    "P-AUROC": 89.9,
+    "P-AP": 33.1,
+    "P-F1max": 35.2,
+    "P-AUPRO": 93.0
+   },
+   "screw": {
+    "I-AUROC": 85.9,
+    "I-AP": 93.8,
+    "I-F1max": 90.3,
+    "P-AUROC": 97.9,
+    "P-AP": 28.8,
+    "P-F1max": 34.5,
+    "P-AUPRO": 91.4
+   },
+   "tile": {
+    "I-AUROC": 99.6,
+    "I-AP": 99.7,
+    "I-F1max": 98.2,
+    "P-AUROC": 95.8,
+    "P-AP": 68.2,
+    "P-F1max": 67.8,
+    "P-AUPRO": 91.2
+   },
+   "toothbrush": {
+    "I-AUROC": 86.4,
+    "I-AP": 92.5,
+    "I-F1max": 95.1,
+    "P-AUROC": 87.7,
+    "P-AP": 13.5,
+    "P-F1max": 22.9,
+    "P-AUPRO": 80.9
+   },
+   "transistor": {
+    "I-AUROC": 88.7,
+    "I-AP": 87.1,
+    "I-F1max": 81.1,
+    "P-AUROC": 69.3,
+    "P-AP": 15.6,
+    "P-F1max": 19.5,
+    "P-AUPRO": 58.1
+   },
+   "wood": {
+    "I-AUROC": 98.7,
+    "I-AP": 99.5,
+    "I-F1max": 96.7,
+    "P-AUROC": 96.9,
+    "P-AP": 57.5,
+    "P-F1max": 60.9,
+    "P-AUPRO": 94.6
+   },
+   "zipper": {
+    "I-AUROC": 99.3,
+    "I-AP": 99.8,
+    "I-F1max": 98.3,
+    "P-AUROC": 91.8,
+    "P-AP": 44.4,
+    "P-F1max": 47.7,
+    "P-AUPRO": 78.8
+   }
+  },
+  "avg": {
+   "I-AUROC": 93.5,
+   "I-AP": 96.7,
+   "I-F1max": 93.7,
+   "P-AUROC": 90.9,
+   "P-AP": 38.3,
+   "P-F1max": 43.2,
+   "P-AUPRO": 85.8
+  }
+ },
+ "mvtec|1|10": {
+  "per_class": {
+   "bottle": {
+    "I-AUROC": 99.2,
+    "I-AP": 99.6,
+    "I-F1max": 98.4,
+    "P-AUROC": 95.6,
+    "P-AP": 74.8,
+    "P-F1max": 70.5,
+    "P-AUPRO": 90.8
+   },
+   "cable": {
+    "I-AUROC": 85.7,
+    "I-AP": 90.8,
+    "I-F1max": 84.8,
+    "P-AUROC": 87.4,
+    "P-AP": 39.5,
+    "P-F1max": 41.2,
+    "P-AUPRO": 82.6
+   },
+   "capsule": {
+    "I-AUROC": 84.9,
+    "I-AP": 96.4,
+    "I-F1max": 94.7,
+    "P-AUROC": 97.2,
+    "P-AP": 33.9,
+    "P-F1max": 40.0,
+    "P-AUPRO": 95.8
+   },
+   "carpet": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.3,
+    "P-AP": 71.4,
+    "P-F1max": 68.5,
+    "P-AUPRO": 98.2
+   },
+   "grid": {
+    "I-AUROC": 91.9,
+    "I-AP": 97.3,
+    "I-F1max": 90.6,
+    "P-AUROC": 96.1,
+    "P-AP": 35.8,
+    "P-F1max": 44.2,
+    "P-AUPRO": 82.6
+   },
+   "hazelnut": {
+    "I-AUROC": 99.8,
+    "I-AP": 99.6,
+    "I-F1max": 99.3,
+    "P-AUROC": 98.9,
+    "P-AP": 74.1,
+    "P-F1max": 69.7,
+    "P-AUPRO": 97.0
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.6,
+    "P-AP": 59.4,
+    "P-F1max": 60.8,
+    "P-AUPRO": 99.1
+   },
+   "metal_nut": {
+    "I-AUROC": 99.5,
+    "I-AP": 99.8,
+    "I-F1max": 98.9,
+    "P-AUROC": 88.6,
+    "P-AP": 63.4,
+    "P-F1max": 61.1,
+    "P-AUPRO": 88.5
+   },
+   "pill": {
+    "I-AUROC": 93.2,
+    "I-AP": 98.2,
+    "I-F1max": 95.2,
+    "P-AUROC": 93.2,
+    "P-AP": 54.8,
+    "P-F1max": 54.9,
+    "P-AUPRO": 96.4
+   },
+   "screw": {
+    "I-AUROC": 73.8,
+    "I-AP": 87.7,
+    "I-F1max": 87.6,
+    "P-AUROC": 97.4,
+    "P-AP": 14.7,
+    "P-F1max": 20.4,
+    "P-AUPRO": 90.1
+   },
+   "tile": {
+    "I-AUROC": 99.6,
+    "I-AP": 99.7,
+    "I-F1max": 97.7,
+    "P-AUROC": 96.2,
+    "P-AP": 72.4,
+    "P-F1max": 68.7,
+    "P-AUPRO": 92.1
+   },
+   "toothbrush": {
+    "I-AUROC": 90.6,
+    "I-AP": 96.0,
+    "I-F1max": 90.6,
+    "P-AUROC": 97.3,
+    "P-AP": 46.5,
+    "P-F1max": 49.2,
+    "P-AUPRO": 88.4
+   },
+   "transistor": {
+    "I-AUROC": 96.4,
+    "I-AP": 94.5,
+    "I-F1max": 89.5,
+    "P-AUROC": 74.2,
+    "P-AP": 23.5,
+    "P-F1max": 24.9,
+    "P-AUPRO": 60.0
+   },
+   "wood": {
+    "I-AUROC": 99.8,
+    "I-AP": 99.8,
+    "I-F1max": 99.2,
+    "P-AUROC": 97.4,
+    "P-AP": 73.0,
+    "P-F1max": 68.9,
+    "P-AUPRO": 97.3
+   },
+   "zipper": {
+    "I-AUROC": 98.3,
+    "I-AP": 99.6,
+    "I-F1max": 98.3,
+    "P-AUROC": 93.6,
+    "P-AP": 50.0,
+    "P-F1max": 52.0,
+    "P-AUPRO": 81.9
+   }
+  },
+  "avg": {
+   "I-AUROC": 94.2,
+   "I-AP": 97.2,
+   "I-F1max": 95.0,
+   "P-AUROC": 94.1,
+   "P-AP": 52.5,
+   "P-F1max": 53.0,
+   "P-AUPRO": 89.4
+  }
+ },
+ "mvtec|1|20": {
+  "per_class": {
+   "bottle": {
+    "I-AUROC": 98.9,
+    "I-AP": 99.5,
+    "I-F1max": 96.9,
+    "P-AUROC": 95.7,
+    "P-AP": 75.5,
+    "P-F1max": 71.6,
+    "P-AUPRO": 90.9
+   },
+   "cable": {
+    "I-AUROC": 89.7,
+    "I-AP": 93.6,
+    "I-F1max": 86.2,
+    "P-AUROC": 88.8,
+    "P-AP": 41.6,
+    "P-F1max": 43.9,
+    "P-AUPRO": 83.1
+   },
+   "capsule": {
+    "I-AUROC": 87.8,
+    "I-AP": 97.2,
+    "I-F1max": 94.7,
+    "P-AUROC": 97.3,
+    "P-AP": 39.1,
+    "P-F1max": 41.9,
+    "P-AUPRO": 96.0
+   },
+   "carpet": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.2,
+    "P-AP": 71.0,
+    "P-F1max": 68.3,
+    "P-AUPRO": 98.2
+   },
+   "grid": {
+    "I-AUROC": 93.5,
+    "I-AP": 97.7,
+    "I-F1max": 90.7,
+    "P-AUROC": 96.7,
+    "P-AP": 35.5,
+    "P-F1max": 43.5,
+    "P-AUPRO": 85.1
+   },
+   "hazelnut": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.7,
+    "I-F1max": 100.0,
+    "P-AUROC": 98.9,
+    "P-AP": 75.2,
+    "P-F1max": 70.7,
+    "P-AUPRO": 97.1
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.6,
+    "P-AP": 60.6,
+    "P-F1max": 61.0,
+    "P-AUPRO": 99.2
+   },
+   "metal_nut": {
+    "I-AUROC": 99.5,
+    "I-AP": 99.8,
+    "I-F1max": 98.9,
+    "P-AUROC": 89.0,
+    "P-AP": 64.8,
+    "P-F1max": 62.3,
+    "P-AUPRO": 89.2
+   },
+   "pill": {
+    "I-AUROC": 92.6,
+    "I-AP": 98.0,
+    "I-F1max": 95.6,
+    "P-AUROC": 93.3,
+    "P-AP": 55.4,
+    "P-F1max": 55.5,
+    "P-AUPRO": 96.3
+   },
+   "screw": {
+    "I-AUROC": 69.5,
+    "I-AP": 86.2,
+    "I-F1max": 87.4,
+    "P-AUROC": 97.4,
+    "P-AP": 24.0,
+    "P-F1max": 29.9,
+    "P-AUPRO": 90.2
+   },
+   "tile": {
+    "I-AUROC": 99.5,
+    "I-AP": 99.7,
+    "I-F1max": 97.6,
+    "P-AUROC": 96.1,
+    "P-AP": 72.2,
+    "P-F1max": 68.8,
+    "P-AUPRO": 92.0
+   },
+   "toothbrush": {
+    "I-AUROC": 89.2,
+    "I-AP": 95.6,
+    "I-F1max": 90.3,
+    "P-AUROC": 97.5,
+    "P-AP": 47.9,
+    "P-F1max": 50.2,
+    "P-AUPRO": 86.6
+   },
+   "transistor": {
+    "I-AUROC": 95.5,
+    "I-AP": 94.0,
+    "I-F1max": 90.9,
+    "P-AUROC": 74.4,
+    "P-AP": 26.8,
+    "P-F1max": 28.2,
+    "P-AUPRO": 60.2
+   },
+   "wood": {
+    "I-AUROC": 99.7,
+    "I-AP": 99.8,
+    "I-F1max": 99.2,
+    "P-AUROC": 97.0,
+    "P-AP": 71.6,
+    "P-F1max": 68.1,
+    "P-AUPRO": 97.2
+   },
+   "zipper": {
+    "I-AUROC": 98.2,
+    "I-AP": 99.5,
+    "I-F1max": 97.9,
+    "P-AUROC": 93.4,
+    "P-AP": 49.3,
+    "P-F1max": 51.9,
+    "P-AUPRO": 81.7
+   }
+  },
+  "avg": {
+   "I-AUROC": 94.2,
+   "I-AP": 97.3,
+   "I-F1max": 95.1,
+   "P-AUROC": 94.3,
+   "P-AP": 54.0,
+   "P-F1max": 54.4,
+   "P-AUPRO": 89.5
+  }
+ },
+ "mvtec|1|30": {
+  "per_class": {
+   "bottle": {
+    "I-AUROC": 99.1,
+    "I-AP": 99.6,
+    "I-F1max": 97.7,
+    "P-AUROC": 95.6,
+    "P-AP": 75.1,
+    "P-F1max": 71.1,
+    "P-AUPRO": 90.9
+   },
+   "cable": {
+    "I-AUROC": 90.2,
+    "I-AP": 93.9,
+    "I-F1max": 86.2,
+    "P-AUROC": 88.8,
+    "P-AP": 41.1,
+    "P-F1max": 43.0,
+    "P-AUPRO": 83.1
+   },
+   "capsule": {
+    "I-AUROC": 97.2,
+    "I-AP": 99.4,
+    "I-F1max": 97.3,
+    "P-AUROC": 97.5,
+    "P-AP": 48.3,
+    "P-F1max": 49.1,
+    "P-AUPRO": 96.6
+   },
+   "carpet": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.2,
+    "P-AP": 71.6,
+    "P-F1max": 68.5,
+    "P-AUPRO": 98.2
+   },
+   "grid": {
+    "I-AUROC": 91.1,
+    "I-AP": 97.0,
+    "I-F1max": 89.3,
+    "P-AUROC": 96.6,
+    "P-AP": 36.3,
+    "P-F1max": 43.2,
+    "P-AUPRO": 85.1
+   },
+   "hazelnut": {
+    "I-AUROC": 99.8,
+    "I-AP": 99.6,
+    "I-F1max": 98.6,
+    "P-AUROC": 98.9,
+    "P-AP": 74.9,
+    "P-F1max": 70.6,
+    "P-AUPRO": 97.1
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.6,
+    "P-AP": 60.6,
+    "P-F1max": 60.6,
+    "P-AUPRO": 99.3
+   },
+   "metal_nut": {
+    "I-AUROC": 98.7,
+    "I-AP": 99.6,
+    "I-F1max": 98.4,
+    "P-AUROC": 89.4,
+    "P-AP": 66.6,
+    "P-F1max": 63.2,
+    "P-AUPRO": 88.5
+   },
+   "pill": {
+    "I-AUROC": 91.9,
+    "I-AP": 97.9,
+    "I-F1max": 94.8,
+    "P-AUROC": 93.5,
+    "P-AP": 55.6,
+    "P-F1max": 55.4,
+    "P-AUPRO": 96.4
+   },
+   "screw": {
+    "I-AUROC": 78.8,
+    "I-AP": 90.8,
+    "I-F1max": 87.3,
+    "P-AUROC": 97.7,
+    "P-AP": 19.7,
+    "P-F1max": 25.1,
+    "P-AUPRO": 91.2
+   },
+   "tile": {
+    "I-AUROC": 99.4,
+    "I-AP": 99.6,
+    "I-F1max": 97.1,
+    "P-AUROC": 96.1,
+    "P-AP": 72.4,
+    "P-F1max": 68.7,
+    "P-AUPRO": 92.0
+   },
+   "toothbrush": {
+    "I-AUROC": 92.2,
+    "I-AP": 95.8,
+    "I-F1max": 96.8,
+    "P-AUROC": 97.9,
+    "P-AP": 49.0,
+    "P-F1max": 50.3,
+    "P-AUPRO": 91.1
+   },
+   "transistor": {
+    "I-AUROC": 92.6,
+    "I-AP": 90.7,
+    "I-F1max": 86.5,
+    "P-AUROC": 75.2,
+    "P-AP": 26.8,
+    "P-F1max": 27.5,
+    "P-AUPRO": 61.1
+   },
+   "wood": {
+    "I-AUROC": 99.5,
+    "I-AP": 99.7,
+    "I-F1max": 97.6,
+    "P-AUROC": 96.9,
+    "P-AP": 72.3,
+    "P-F1max": 68.7,
+    "P-AUPRO": 97.0
+   },
+   "zipper": {
+    "I-AUROC": 97.7,
+    "I-AP": 99.4,
+    "I-F1max": 97.5,
+    "P-AUROC": 93.6,
+    "P-AP": 50.5,
+    "P-F1max": 52.5,
+    "P-AUPRO": 81.9
+   }
+  },
+  "avg": {
+   "I-AUROC": 95.2,
+   "I-AP": 97.5,
+   "I-F1max": 95.0,
+   "P-AUROC": 94.4,
+   "P-AP": 54.7,
+   "P-F1max": 54.5,
+   "P-AUPRO": 90.0
+  }
+ },
+ "mvtec|2|10": {
+  "per_class": {
+   "bottle": {
+    "I-AUROC": 99.1,
+    "I-AP": 99.6,
+    "I-F1max": 98.4,
+    "P-AUROC": 95.8,
+    "P-AP": 75.3,
+    "P-F1max": 71.6,
+    "P-AUPRO": 90.9
+   },
+   "cable": {
+    "I-AUROC": 90.2,
+    "I-AP": 93.7,
+    "I-F1max": 88.7,
+    "P-AUROC": 88.6,
+    "P-AP": 41.7,
+    "P-F1max": 43.2,
+    "P-AUPRO": 84.1
+   },
+   "capsule": {
+    "I-AUROC": 97.4,
+    "I-AP": 99.4,
+    "I-F1max": 96.9,
+    "P-AUROC": 97.6,
+    "P-AP": 49.1,
+    "P-F1max": 49.5,
+    "P-AUPRO": 96.8
+   },
+   "carpet": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.3,
+    "P-AP": 71.4,
+    "P-F1max": 68.4,
+    "P-AUPRO": 98.2
+   },
+   "grid": {
+    "I-AUROC": 91.2,
+    "I-AP": 97.0,
+    "I-F1max": 89.5,
+    "P-AUROC": 97.4,
+    "P-AP": 37.2,
+    "P-F1max": 44.2,
+    "P-AUPRO": 88.0
+   },
+   "hazelnut": {
+    "I-AUROC": 99.9,
+    "I-AP": 99.7,
+    "I-F1max": 98.6,
+    "P-AUROC": 98.9,
+    "P-AP": 74.0,
+    "P-F1max": 70.0,
+    "P-AUPRO": 97.2
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.6,
+    "P-AP": 59.7,
+    "P-F1max": 60.8,
+    "P-AUPRO": 99.1
+   },
+   "metal_nut": {
+    "I-AUROC": 99.8,
+    "I-AP": 99.9,
+    "I-F1max": 98.9,
+    "P-AUROC": 89.3,
+    "P-AP": 65.5,
+    "P-F1max": 63.5,
+    "P-AUPRO": 89.6
+   },
+   "pill": {
+    "I-AUROC": 93.1,
+    "I-AP": 98.1,
+    "I-F1max": 95.4,
+    "P-AUROC": 93.1,
+    "P-AP": 54.1,
+    "P-F1max": 54.3,
+    "P-AUPRO": 96.2
+   },
+   "screw": {
+    "I-AUROC": 82.9,
+    "I-AP": 93.1,
+    "I-F1max": 88.7,
+    "P-AUROC": 98.0,
+    "P-AP": 25.1,
+    "P-F1max": 29.3,
+    "P-AUPRO": 92.4
+   },
+   "tile": {
+    "I-AUROC": 99.4,
+    "I-AP": 99.6,
+    "I-F1max": 97.7,
+    "P-AUROC": 96.2,
+    "P-AP": 72.5,
+    "P-F1max": 68.9,
+    "P-AUPRO": 92.2
+   },
+   "toothbrush": {
+    "I-AUROC": 91.7,
+    "I-AP": 95.9,
+    "I-F1max": 93.8,
+    "P-AUROC": 98.3,
+    "P-AP": 51.6,
+    "P-F1max": 53.4,
+    "P-AUPRO": 92.9
+   },
+   "transistor": {
+    "I-AUROC": 95.6,
+    "I-AP": 93.7,
+    "I-F1max": 86.5,
+    "P-AUROC": 74.9,
+    "P-AP": 24.7,
+    "P-F1max": 25.6,
+    "P-AUPRO": 60.2
+   },
+   "wood": {
+    "I-AUROC": 99.8,
+    "I-AP": 99.8,
+    "I-F1max": 99.2,
+    "P-AUROC": 97.4,
+    "P-AP": 73.6,
+    "P-F1max": 69.1,
+    "P-AUPRO": 97.3
+   },
+   "zipper": {
+    "I-AUROC": 98.2,
+    "I-AP": 99.5,
+    "I-F1max": 98.3,
+    "P-AUROC": 93.7,
+    "P-AP": 50.1,
+    "P-F1max": 52.1,
+    "P-AUPRO": 82.1
+   }
+  },
+  "avg": {
+   "I-AUROC": 95.9,
+   "I-AP": 97.9,
+   "I-F1max": 95.4,
+   "P-AUROC": 94.5,
+   "P-AP": 55.0,
+   "P-F1max": 54.9,
+   "P-AUPRO": 90.5
+  }
+ },
+ "mvtec|2|20": {
+  "per_class": {
+   "bottle": {
+    "I-AUROC": 99.5,
+    "I-AP": 99.7,
+    "I-F1max": 98.4,
+    "P-AUROC": 95.9,
+    "P-AP": 76.4,
+    "P-F1max": 72.3,
+    "P-AUPRO": 91.2
+   },
+   "cable": {
+    "I-AUROC": 89.0,
+    "I-AP": 93.3,
+    "I-F1max": 86.5,
+    "P-AUROC": 88.6,
+    "P-AP": 41.1,
+    "P-F1max": 43.7,
+    "P-AUPRO": 84.0
+   },
+   "capsule": {
+    "I-AUROC": 87.4,
+    "I-AP": 97.1,
+    "I-F1max": 94.7,
+    "P-AUROC": 97.2,
+    "P-AP": 37.0,
+    "P-F1max": 41.3,
+    "P-AUPRO": 95.9
+   },
+   "carpet": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.2,
+    "P-AP": 70.8,
+    "P-F1max": 68.4,
+    "P-AUPRO": 98.2
+   },
+   "grid": {
+    "I-AUROC": 97.3,
+    "I-AP": 98.9,
+    "I-F1max": 94.1,
+    "P-AUROC": 97.8,
+    "P-AP": 40.8,
+    "P-F1max": 45.9,
+    "P-AUPRO": 90.2
+   },
+   "hazelnut": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.7,
+    "I-F1max": 100.0,
+    "P-AUROC": 98.9,
+    "P-AP": 75.1,
+    "P-F1max": 70.6,
+    "P-AUPRO": 97.2
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.6,
+    "P-AP": 61.0,
+    "P-F1max": 60.9,
+    "P-AUPRO": 99.3
+   },
+   "metal_nut": {
+    "I-AUROC": 99.7,
+    "I-AP": 99.9,
+    "I-F1max": 99.5,
+    "P-AUROC": 89.8,
+    "P-AP": 68.4,
+    "P-F1max": 66.1,
+    "P-AUPRO": 90.0
+   },
+   "pill": {
+    "I-AUROC": 93.5,
+    "I-AP": 98.4,
+    "I-F1max": 95.2,
+    "P-AUROC": 93.5,
+    "P-AP": 56.9,
+    "P-F1max": 57.2,
+    "P-AUPRO": 96.4
+   },
+   "screw": {
+    "I-AUROC": 76.2,
+    "I-AP": 89.5,
+    "I-F1max": 87.5,
+    "P-AUROC": 97.9,
+    "P-AP": 23.5,
+    "P-F1max": 30.0,
+    "P-AUPRO": 91.1
+   },
+   "tile": {
+    "I-AUROC": 99.5,
+    "I-AP": 99.7,
+    "I-F1max": 97.6,
+    "P-AUROC": 96.2,
+    "P-AP": 72.3,
+    "P-F1max": 68.8,
+    "P-AUPRO": 92.2
+   },
+   "toothbrush": {
+    "I-AUROC": 88.9,
+    "I-AP": 95.5,
+    "I-F1max": 90.3,
+    "P-AUROC": 97.4,
+    "P-AP": 46.8,
+    "P-F1max": 48.8,
+    "P-AUPRO": 86.3
+   },
+   "transistor": {
+    "I-AUROC": 95.2,
+    "I-AP": 92.9,
+    "I-F1max": 88.3,
+    "P-AUROC": 74.8,
+    "P-AP": 26.1,
+    "P-F1max": 26.9,
+    "P-AUPRO": 60.6
+   },
+   "wood": {
+    "I-AUROC": 99.7,
+    "I-AP": 99.8,
+    "I-F1max": 99.2,
+    "P-AUROC": 97.3,
+    "P-AP": 72.3,
+    "P-F1max": 68.5,
+    "P-AUPRO": 97.3
+   },
+   "zipper": {
+    "I-AUROC": 98.1,
+    "I-AP": 99.5,
+    "I-F1max": 97.5,
+    "P-AUROC": 93.6,
+    "P-AP": 49.8,
+    "P-F1max": 51.6,
+    "P-AUPRO": 81.9
+   }
+  },
+  "avg": {
+   "I-AUROC": 94.9,
+   "I-AP": 97.6,
+   "I-F1max": 95.3,
+   "P-AUROC": 94.5,
+   "P-AP": 54.6,
+   "P-F1max": 54.7,
+   "P-AUPRO": 90.1
+  }
+ },
+ "mvtec|2|30": {
+  "per_class": {
+   "bottle": {
+    "I-AUROC": 99.0,
+    "I-AP": 99.6,
+    "I-F1max": 97.6,
+    "P-AUROC": 95.8,
+    "P-AP": 75.9,
+    "P-F1max": 72.0,
+    "P-AUPRO": 91.1
+   },
+   "cable": {
+    "I-AUROC": 92.1,
+    "I-AP": 95.3,
+    "I-F1max": 89.3,
+    "P-AUROC": 88.7,
+    "P-AP": 43.0,
+    "P-F1max": 45.5,
+    "P-AUPRO": 85.2
+   },
+   "capsule": {
+    "I-AUROC": 98.0,
+    "I-AP": 99.6,
+    "I-F1max": 97.2,
+    "P-AUROC": 97.6,
+    "P-AP": 49.9,
+    "P-F1max": 50.3,
+    "P-AUPRO": 96.8
+   },
+   "carpet": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.3,
+    "P-AP": 71.8,
+    "P-F1max": 68.7,
+    "P-AUPRO": 98.2
+   },
+   "grid": {
+    "I-AUROC": 91.1,
+    "I-AP": 96.9,
+    "I-F1max": 89.4,
+    "P-AUROC": 96.9,
+    "P-AP": 35.5,
+    "P-F1max": 43.5,
+    "P-AUPRO": 86.4
+   },
+   "hazelnut": {
+    "I-AUROC": 99.6,
+    "I-AP": 99.5,
+    "I-F1max": 97.8,
+    "P-AUROC": 98.8,
+    "P-AP": 72.8,
+    "P-F1max": 69.8,
+    "P-AUPRO": 97.1
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.6,
+    "P-AP": 60.9,
+    "P-F1max": 60.6,
+    "P-AUPRO": 99.3
+   },
+   "metal_nut": {
+    "I-AUROC": 98.7,
+    "I-AP": 99.6,
+    "I-F1max": 98.4,
+    "P-AUROC": 89.4,
+    "P-AP": 66.6,
+    "P-F1max": 63.2,
+    "P-AUPRO": 88.5
+   },
+   "pill": {
+    "I-AUROC": 93.5,
+    "I-AP": 98.2,
+    "I-F1max": 95.9,
+    "P-AUROC": 93.4,
+    "P-AP": 55.2,
+    "P-F1max": 55.4,
+    "P-AUPRO": 96.3
+   },
+   "screw": {
+    "I-AUROC": 78.8,
+    "I-AP": 90.8,
+    "I-F1max": 87.3,
+    "P-AUROC": 97.7,
+    "P-AP": 19.7,
+    "P-F1max": 25.1,
+    "P-AUPRO": 91.2
+   },
+   "tile": {
+    "I-AUROC": 99.4,
+    "I-AP": 99.6,
+    "I-F1max": 97.1,
+    "P-AUROC": 96.1,
+    "P-AP": 72.4,
+    "P-F1max": 68.7,
+    "P-AUPRO": 92.0
+   },
+   "toothbrush": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.5,
+    "I-F1max": 100.0,
+    "P-AUROC": 98.7,
+    "P-AP": 61.7,
+    "P-F1max": 60.4,
+    "P-AUPRO": 92.9
+   },
+   "transistor": {
+    "I-AUROC": 94.4,
+    "I-AP": 92.2,
+    "I-F1max": 86.5,
+    "P-AUROC": 75.4,
+    "P-AP": 27.1,
+    "P-F1max": 27.8,
+    "P-AUPRO": 60.9
+   },
+   "wood": {
+    "I-AUROC": 99.6,
+    "I-AP": 99.7,
+    "I-F1max": 98.4,
+    "P-AUROC": 97.1,
+    "P-AP": 72.6,
+    "P-F1max": 68.8,
+    "P-AUPRO": 97.1
+   },
+   "zipper": {
+    "I-AUROC": 98.2,
+    "I-AP": 99.5,
+    "I-F1max": 97.9,
+    "P-AUROC": 93.7,
+    "P-AP": 50.6,
+    "P-F1max": 52.4,
+    "P-AUPRO": 82.2
+   }
+  },
+  "avg": {
+   "I-AUROC": 96.2,
+   "I-AP": 98.0,
+   "I-F1max": 95.5,
+   "P-AUROC": 94.5,
+   "P-AP": 55.7,
+   "P-F1max": 55.5,
+   "P-AUPRO": 90.3
+  }
+ },
+ "mvtec|4|10": {
+  "per_class": {
+   "bottle": {
+    "I-AUROC": 99.3,
+    "I-AP": 99.6,
+    "I-F1max": 98.4,
+    "P-AUROC": 95.9,
+    "P-AP": 76.0,
+    "P-F1max": 72.4,
+    "P-AUPRO": 91.2
+   },
+   "cable": {
+    "I-AUROC": 93.0,
+    "I-AP": 95.6,
+    "I-F1max": 89.2,
+    "P-AUROC": 89.1,
+    "P-AP": 43.2,
+    "P-F1max": 44.6,
+    "P-AUPRO": 84.8
+   },
+   "capsule": {
+    "I-AUROC": 97.6,
+    "I-AP": 99.5,
+    "I-F1max": 97.7,
+    "P-AUROC": 97.7,
+    "P-AP": 50.1,
+    "P-F1max": 50.3,
+    "P-AUPRO": 97.0
+   },
+   "carpet": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 99.4,
+    "P-AUROC": 99.2,
+    "P-AP": 71.1,
+    "P-F1max": 68.2,
+    "P-AUPRO": 98.2
+   },
+   "grid": {
+    "I-AUROC": 96.2,
+    "I-AP": 98.7,
+    "I-F1max": 94.0,
+    "P-AUROC": 97.8,
+    "P-AP": 40.6,
+    "P-F1max": 45.5,
+    "P-AUPRO": 90.4
+   },
+   "hazelnut": {
+    "I-AUROC": 99.9,
+    "I-AP": 99.7,
+    "I-F1max": 99.3,
+    "P-AUROC": 98.9,
+    "P-AP": 73.6,
+    "P-F1max": 70.2,
+    "P-AUPRO": 97.0
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.6,
+    "P-AP": 60.1,
+    "P-F1max": 60.8,
+    "P-AUPRO": 99.2
+   },
+   "metal_nut": {
+    "I-AUROC": 99.9,
+    "I-AP": 99.9,
+    "I-F1max": 98.9,
+    "P-AUROC": 90.4,
+    "P-AP": 70.9,
+    "P-F1max": 69.3,
+    "P-AUPRO": 91.1
+   },
+   "pill": {
+    "I-AUROC": 94.1,
+    "I-AP": 98.3,
+    "I-F1max": 96.1,
+    "P-AUROC": 93.4,
+    "P-AP": 55.6,
+    "P-F1max": 56.0,
+    "P-AUPRO": 96.2
+   },
+   "screw": {
+    "I-AUROC": 84.3,
+    "I-AP": 93.4,
+    "I-F1max": 88.8,
+    "P-AUROC": 98.3,
+    "P-AP": 27.2,
+    "P-F1max": 32.6,
+    "P-AUPRO": 92.9
+   },
+   "tile": {
+    "I-AUROC": 99.3,
+    "I-AP": 99.6,
+    "I-F1max": 97.1,
+    "P-AUROC": 96.3,
+    "P-AP": 72.6,
+    "P-F1max": 69.0,
+    "P-AUPRO": 92.4
+   },
+   "toothbrush": {
+    "I-AUROC": 90.6,
+    "I-AP": 95.3,
+    "I-F1max": 93.8,
+    "P-AUROC": 98.3,
+    "P-AP": 52.1,
+    "P-F1max": 53.9,
+    "P-AUPRO": 91.6
+   },
+   "transistor": {
+    "I-AUROC": 97.2,
+    "I-AP": 96.2,
+    "I-F1max": 90.0,
+    "P-AUROC": 75.9,
+    "P-AP": 26.6,
+    "P-F1max": 27.2,
+    "P-AUPRO": 60.7
+   },
+   "wood": {
+    "I-AUROC": 99.8,
+    "I-AP": 99.8,
+    "I-F1max": 99.2,
+    "P-AUROC": 97.4,
+    "P-AP": 73.7,
+    "P-F1max": 69.2,
+    "P-AUPRO": 97.3
+   },
+   "zipper": {
+    "I-AUROC": 98.2,
+    "I-AP": 99.5,
+    "I-F1max": 98.3,
+    "P-AUROC": 93.8,
+    "P-AP": 50.2,
+    "P-F1max": 52.0,
+    "P-AUPRO": 82.4
+   }
+  },
+  "avg": {
+   "I-AUROC": 96.6,
+   "I-AP": 98.3,
+   "I-F1max": 96.0,
+   "P-AUROC": 94.8,
+   "P-AP": 56.3,
+   "P-F1max": 56.1,
+   "P-AUPRO": 90.8
+  }
+ },
+ "mvtec|4|20": {
+  "per_class": {
+   "bottle": {
+    "I-AUROC": 99.7,
+    "I-AP": 99.7,
+    "I-F1max": 98.4,
+    "P-AUROC": 96.0,
+    "P-AP": 77.0,
+    "P-F1max": 73.1,
+    "P-AUPRO": 91.4
+   },
+   "cable": {
+    "I-AUROC": 91.3,
+    "I-AP": 94.6,
+    "I-F1max": 88.1,
+    "P-AUROC": 89.2,
+    "P-AP": 44.6,
+    "P-F1max": 46.3,
+    "P-AUPRO": 84.8
+   },
+   "capsule": {
+    "I-AUROC": 97.0,
+    "I-AP": 99.3,
+    "I-F1max": 96.4,
+    "P-AUROC": 97.5,
+    "P-AP": 48.0,
+    "P-F1max": 48.3,
+    "P-AUPRO": 96.7
+   },
+   "carpet": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 99.4,
+    "P-AUROC": 99.2,
+    "P-AP": 71.2,
+    "P-F1max": 68.4,
+    "P-AUPRO": 98.2
+   },
+   "grid": {
+    "I-AUROC": 97.0,
+    "I-AP": 98.8,
+    "I-F1max": 94.9,
+    "P-AUROC": 97.8,
+    "P-AP": 42.9,
+    "P-F1max": 46.2,
+    "P-AUPRO": 90.8
+   },
+   "hazelnut": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.7,
+    "I-F1max": 100.0,
+    "P-AUROC": 98.9,
+    "P-AP": 75.7,
+    "P-F1max": 71.0,
+    "P-AUPRO": 97.2
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.6,
+    "P-AP": 60.9,
+    "P-F1max": 60.7,
+    "P-AUPRO": 99.3
+   },
+   "metal_nut": {
+    "I-AUROC": 99.7,
+    "I-AP": 99.9,
+    "I-F1max": 99.5,
+    "P-AUROC": 90.3,
+    "P-AP": 70.3,
+    "P-F1max": 68.4,
+    "P-AUPRO": 90.7
+   },
+   "pill": {
+    "I-AUROC": 94.0,
+    "I-AP": 98.4,
+    "I-F1max": 95.8,
+    "P-AUROC": 93.5,
+    "P-AP": 56.6,
+    "P-F1max": 57.4,
+    "P-AUPRO": 96.3
+   },
+   "screw": {
+    "I-AUROC": 85.8,
+    "I-AP": 94.9,
+    "I-F1max": 87.5,
+    "P-AUROC": 98.3,
+    "P-AP": 33.2,
+    "P-F1max": 37.2,
+    "P-AUPRO": 92.5
+   },
+   "tile": {
+    "I-AUROC": 99.2,
+    "I-AP": 99.6,
+    "I-F1max": 97.6,
+    "P-AUROC": 96.3,
+    "P-AP": 72.5,
+    "P-F1max": 68.9,
+    "P-AUPRO": 92.3
+   },
+   "toothbrush": {
+    "I-AUROC": 99.2,
+    "I-AP": 99.3,
+    "I-F1max": 96.8,
+    "P-AUROC": 99.3,
+    "P-AP": 71.2,
+    "P-F1max": 71.2,
+    "P-AUPRO": 95.0
+   },
+   "transistor": {
+    "I-AUROC": 94.8,
+    "I-AP": 93.2,
+    "I-F1max": 90.0,
+    "P-AUROC": 76.4,
+    "P-AP": 27.6,
+    "P-F1max": 28.3,
+    "P-AUPRO": 61.2
+   },
+   "wood": {
+    "I-AUROC": 99.7,
+    "I-AP": 99.8,
+    "I-F1max": 99.2,
+    "P-AUROC": 97.5,
+    "P-AP": 72.4,
+    "P-F1max": 68.5,
+    "P-AUPRO": 97.3
+   },
+   "zipper": {
+    "I-AUROC": 98.0,
+    "I-AP": 99.5,
+    "I-F1max": 97.9,
+    "P-AUROC": 93.7,
+    "P-AP": 49.9,
+    "P-F1max": 51.7,
+    "P-AUPRO": 82.2
+   }
+  },
+  "avg": {
+   "I-AUROC": 97.0,
+   "I-AP": 98.4,
+   "I-F1max": 96.1,
+   "P-AUROC": 94.9,
+   "P-AP": 58.3,
+   "P-F1max": 57.7,
+   "P-AUPRO": 91.1
+  }
+ },
+ "mvtec|4|30": {
+  "per_class": {
+   "bottle": {
+    "I-AUROC": 99.4,
+    "I-AP": 99.6,
+    "I-F1max": 97.7,
+    "P-AUROC": 95.9,
+    "P-AP": 76.3,
+    "P-F1max": 72.3,
+    "P-AUPRO": 91.3
+   },
+   "cable": {
+    "I-AUROC": 91.9,
+    "I-AP": 95.4,
+    "I-F1max": 88.1,
+    "P-AUROC": 88.2,
+    "P-AP": 44.3,
+    "P-F1max": 46.9,
+    "P-AUPRO": 85.3
+   },
+   "capsule": {
+    "I-AUROC": 97.9,
+    "I-AP": 99.5,
+    "I-F1max": 97.3,
+    "P-AUROC": 97.7,
+    "P-AP": 50.1,
+    "P-F1max": 50.7,
+    "P-AUPRO": 97.0
+   },
+   "carpet": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.3,
+    "P-AP": 71.8,
+    "P-F1max": 68.7,
+    "P-AUPRO": 98.2
+   },
+   "grid": {
+    "I-AUROC": 91.9,
+    "I-AP": 97.2,
+    "I-F1max": 90.0,
+    "P-AUROC": 97.0,
+    "P-AP": 36.5,
+    "P-F1max": 43.1,
+    "P-AUPRO": 86.8
+   },
+   "hazelnut": {
+    "I-AUROC": 99.9,
+    "I-AP": 99.7,
+    "I-F1max": 99.3,
+    "P-AUROC": 99.0,
+    "P-AP": 75.0,
+    "P-F1max": 71.6,
+    "P-AUPRO": 97.4
+   },
+   "leather": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.9,
+    "I-F1max": 100.0,
+    "P-AUROC": 99.6,
+    "P-AP": 61.6,
+    "P-F1max": 61.3,
+    "P-AUPRO": 99.3
+   },
+   "metal_nut": {
+    "I-AUROC": 98.8,
+    "I-AP": 99.6,
+    "I-F1max": 98.4,
+    "P-AUROC": 89.9,
+    "P-AP": 68.4,
+    "P-F1max": 66.0,
+    "P-AUPRO": 89.6
+   },
+   "pill": {
+    "I-AUROC": 93.9,
+    "I-AP": 98.2,
+    "I-F1max": 95.9,
+    "P-AUROC": 93.4,
+    "P-AP": 55.9,
+    "P-F1max": 56.7,
+    "P-AUPRO": 96.3
+   },
+   "screw": {
+    "I-AUROC": 77.9,
+    "I-AP": 90.3,
+    "I-F1max": 91.3,
+    "P-AUROC": 98.1,
+    "P-AP": 29.8,
+    "P-F1max": 32.7,
+    "P-AUPRO": 92.6
+   },
+   "tile": {
+    "I-AUROC": 99.4,
+    "I-AP": 99.7,
+    "I-F1max": 97.6,
+    "P-AUROC": 96.3,
+    "P-AP": 72.7,
+    "P-F1max": 68.9,
+    "P-AUPRO": 92.3
+   },
+   "toothbrush": {
+    "I-AUROC": 100.0,
+    "I-AP": 99.5,
+    "I-F1max": 100.0,
+    "P-AUROC": 98.9,
+    "P-AP": 64.2,
+    "P-F1max": 62.8,
+    "P-AUPRO": 93.4
+   },
+   "transistor": {
+    "I-AUROC": 94.1,
+    "I-AP": 91.7,
+    "I-F1max": 88.1,
+    "P-AUROC": 75.9,
+    "P-AP": 27.1,
+    "P-F1max": 28.1,
+    "P-AUPRO": 61.3
+   },
+   "wood": {
+    "I-AUROC": 99.8,
+    "I-AP": 99.8,
+    "I-F1max": 99.2,
+    "P-AUROC": 97.1,
+    "P-AP": 73.2,
+    "P-F1max": 69.0,
+    "P-AUPRO": 97.2
+   },
+   "zipper": {
+    "I-AUROC": 98.6,
+    "I-AP": 99.6,
+    "I-F1max": 97.9,
+    "P-AUROC": 93.8,
+    "P-AP": 50.3,
+    "P-F1max": 51.9,
+    "P-AUPRO": 82.5
+   }
+  },
+  "avg": {
+   "I-AUROC": 96.2,
+   "I-AP": 98.0,
+   "I-F1max": 96.1,
+   "P-AUROC": 94.7,
+   "P-AP": 57.1,
+   "P-F1max": 56.7,
+   "P-AUPRO": 90.7
+  }
+ },
+ "visa|0|10": {
+  "per_class": {
+   "candle": {
+    "I-AUROC": 87.4,
+    "I-AP": 90.6,
+    "I-F1max": 82.3,
+    "P-AUROC": 98.7,
+    "P-AP": 21.8,
+    "P-F1max": 35.5,
+    "P-AUPRO": 96.6
+   },
+   "capsules": {
+    "I-AUROC": 94.0,
+    "I-AP": 96.8,
+    "I-F1max": 90.7,
+    "P-AUROC": 94.1,
+    "P-AP": 33.5,
+    "P-F1max": 44.2,
+    "P-AUPRO": 82.1
+   },
+   "cashew": {
+    "I-AUROC": 86.2,
+    "I-AP": 94.0,
+    "I-F1max": 84.0,
+    "P-AUROC": 93.6,
+    "P-AP": 22.6,
+    "P-F1max": 27.8,
+    "P-AUPRO": 94.0
+   },
+   "chewinggum": {
+    "I-AUROC": 96.8,
+    "I-AP": 98.7,
+    "I-F1max": 96.4,
+    "P-AUROC": 99.5,
+    "P-AP": 82.7,
+    "P-F1max": 77.8,
+    "P-AUPRO": 93.7
+   },
+   "fryum": {
+    "I-AUROC": 92.0,
+    "I-AP": 96.2,
+    "I-F1max": 88.9,
+    "P-AUROC": 95.3,
+    "P-AP": 26.5,
+    "P-F1max": 33.7,
+    "P-AUPRO": 87.5
+   },
+   "macaroni1": {
+    "I-AUROC": 82.7,
+    "I-AP": 84.6,
+    "I-F1max": 74.8,
+    "P-AUROC": 98.0,
+    "P-AP": 16.2,
+    "P-F1max": 22.9,
+    "P-AUPRO": 89.6
+   },
+   "macaroni2": {
+    "I-AUROC": 71.5,
+    "I-AP": 70.5,
+    "I-F1max": 72.6,
+    "P-AUROC": 98.2,
+    "P-AP": 2.2,
+    "P-F1max": 6.4,
+    "P-AUPRO": 87.4
+   },
+   "pcb1": {
+    "I-AUROC": 83.7,
+    "I-AP": 85.7,
+    "I-F1max": 79.4,
+    "P-AUROC": 96.3,
+    "P-AP": 15.8,
+    "P-F1max": 24.7,
+    "P-AUPRO": 85.0
+   },
+   "pcb2": {
+    "I-AUROC": 66.1,
+    "I-AP": 68.6,
+    "I-F1max": 69.9,
+    "P-AUROC": 92.9,
+    "P-AP": 12.4,
+    "P-F1max": 20.1,
+    "P-AUPRO": 80.2
+   },
+   "pcb3": {
+    "I-AUROC": 65.5,
+    "I-AP": 72.1,
+    "I-F1max": 67.1,
+    "P-AUROC": 88.0,
+    "P-AP": 4.7,
+    "P-F1max": 10.6,
+    "P-AUPRO": 69.9
+   },
+   "pcb4": {
+    "I-AUROC": 97.2,
+    "I-AP": 97.0,
+    "I-F1max": 92.3,
+    "P-AUROC": 95.2,
+    "P-AP": 31.7,
+    "P-F1max": 36.9,
+    "P-AUPRO": 90.1
+   },
+   "pipe_fryum": {
+    "I-AUROC": 96.6,
+    "I-AP": 98.0,
+    "I-F1max": 96.1,
+    "P-AUROC": 98.4,
+    "P-AP": 44.3,
+    "P-F1max": 52.6,
+    "P-AUPRO": 98.1
+   }
+  },
+  "avg": {
+   "I-AUROC": 85.0,
+   "I-AP": 87.7,
+   "I-F1max": 82.9,
+   "P-AUROC": 95.7,
+   "P-AP": 26.2,
+   "P-F1max": 32.8,
+   "P-AUPRO": 87.9
+  }
+ },
+ "visa|1|10": {
+  "per_class": {
+   "candle": {
+    "I-AUROC": 93.3,
+    "I-AP": 94.3,
+    "I-F1max": 87.5,
+    "P-AUROC": 98.8,
+    "P-AP": 24.5,
+    "P-F1max": 38.8,
+    "P-AUPRO": 97.0
+   },
+   "capsules": {
+    "I-AUROC": 94.1,
+    "I-AP": 96.3,
+    "I-F1max": 91.5,
+    "P-AUROC": 96.2,
+    "P-AP": 25.8,
+    "P-F1max": 33.8,
+    "P-AUPRO": 91.6
+   },
+   "cashew": {
+    "I-AUROC": 95.6,
+    "I-AP": 98.0,
+    "I-F1max": 92.2,
+    "P-AUROC": 93.4,
+    "P-AP": 45.7,
+    "P-F1max": 52.8,
+    "P-AUPRO": 91.4
+   },
+   "chewinggum": {
+    "I-AUROC": 98.1,
+    "I-AP": 99.2,
+    "I-F1max": 97.0,
+    "P-AUROC": 99.7,
+    "P-AP": 81.7,
+    "P-F1max": 76.8,
+    "P-AUPRO": 96.2
+   },
+   "fryum": {
+    "I-AUROC": 96.9,
+    "I-AP": 98.7,
+    "I-F1max": 94.4,
+    "P-AUROC": 96.7,
+    "P-AP": 39.7,
+    "P-F1max": 44.6,
+    "P-AUPRO": 90.5
+   },
+   "macaroni1": {
+    "I-AUROC": 93.1,
+    "I-AP": 94.3,
+    "I-F1max": 86.0,
+    "P-AUROC": 99.0,
+    "P-AP": 27.1,
+    "P-F1max": 33.6,
+    "P-AUPRO": 94.2
+   },
+   "macaroni2": {
+    "I-AUROC": 73.5,
+    "I-AP": 78.4,
+    "I-F1max": 70.1,
+    "P-AUROC": 98.5,
+    "P-AP": 13.2,
+    "P-F1max": 25.3,
+    "P-AUPRO": 91.8
+   },
+   "pcb1": {
+    "I-AUROC": 92.2,
+    "I-AP": 90.8,
+    "I-F1max": 85.6,
+    "P-AUROC": 98.4,
+    "P-AP": 56.3,
+    "P-F1max": 57.8,
+    "P-AUPRO": 90.6
+   },
+   "pcb2": {
+    "I-AUROC": 83.7,
+    "I-AP": 86.0,
+    "I-F1max": 77.2,
+    "P-AUROC": 94.4,
+    "P-AP": 19.7,
+    "P-F1max": 29.5,
+    "P-AUPRO": 80.9
+   },
+   "pcb3": {
+    "I-AUROC": 84.3,
+    "I-AP": 85.9,
+    "I-F1max": 76.0,
+    "P-AUROC": 91.7,
+    "P-AP": 29.3,
+    "P-F1max": 35.4,
+    "P-AUPRO": 80.4
+   },
+   "pcb4": {
+    "I-AUROC": 98.7,
+    "I-AP": 98.3,
+    "I-F1max": 95.6,
+    "P-AUROC": 95.9,
+    "P-AP": 34.9,
+    "P-F1max": 38.5,
+    "P-AUPRO": 91.5
+   },
+   "pipe_fryum": {
+    "I-AUROC": 99.6,
+    "I-AP": 99.7,
+    "I-F1max": 98.5,
+    "P-AUROC": 99.4,
+    "P-AP": 69.6,
+    "P-F1max": 69.5,
+    "P-AUPRO": 97.8
+   }
+  },
+  "avg": {
+   "I-AUROC": 91.9,
+   "I-AP": 93.3,
+   "I-F1max": 87.6,
+   "P-AUROC": 96.8,
+   "P-AP": 39.0,
+   "P-F1max": 44.7,
+   "P-AUPRO": 91.2
+  }
+ },
+ "visa|1|20": {
+  "per_class": {
+   "candle": {
+    "I-AUROC": 93.4,
+    "I-AP": 94.1,
+    "I-F1max": 87.9,
+    "P-AUROC": 98.9,
+    "P-AP": 22.2,
+    "P-F1max": 35.3,
+    "P-AUPRO": 97.3
+   },
+   "capsules": {
+    "I-AUROC": 94.1,
+    "I-AP": 96.6,
+    "I-F1max": 91.0,
+    "P-AUROC": 97.6,
+    "P-AP": 32.0,
+    "P-F1max": 38.2,
+    "P-AUPRO": 94.5
+   },
+   "cashew": {
+    "I-AUROC": 95.3,
+    "I-AP": 97.9,
+    "I-F1max": 92.0,
+    "P-AUROC": 91.8,
+    "P-AP": 45.3,
+    "P-F1max": 53.1,
+    "P-AUPRO": 90.6
+   },
+   "chewinggum": {
+    "I-AUROC": 98.1,
+    "I-AP": 99.2,
+    "I-F1max": 96.0,
+    "P-AUROC": 99.7,
+    "P-AP": 82.1,
+    "P-F1max": 76.8,
+    "P-AUPRO": 95.6
+   },
+   "fryum": {
+    "I-AUROC": 95.3,
+    "I-AP": 97.9,
+    "I-F1max": 91.1,
+    "P-AUROC": 96.8,
+    "P-AP": 42.5,
+    "P-F1max": 46.2,
+    "P-AUPRO": 89.7
+   },
+   "macaroni1": {
+    "I-AUROC": 92.2,
+    "I-AP": 93.3,
+    "I-F1max": 84.6,
+    "P-AUROC": 99.0,
+    "P-AP": 26.6,
+    "P-F1max": 34.3,
+    "P-AUPRO": 93.8
+   },
+   "macaroni2": {
+    "I-AUROC": 79.1,
+    "I-AP": 81.8,
+    "I-F1max": 74.1,
+    "P-AUROC": 98.4,
+    "P-AP": 15.0,
+    "P-F1max": 25.3,
+    "P-AUPRO": 91.8
+   },
+   "pcb1": {
+    "I-AUROC": 65.5,
+    "I-AP": 71.1,
+    "I-F1max": 69.1,
+    "P-AUROC": 98.2,
+    "P-AP": 61.2,
+    "P-F1max": 60.5,
+    "P-AUPRO": 82.9
+   },
+   "pcb2": {
+    "I-AUROC": 82.6,
+    "I-AP": 86.0,
+    "I-F1max": 77.1,
+    "P-AUROC": 94.9,
+    "P-AP": 19.3,
+    "P-F1max": 29.3,
+    "P-AUPRO": 82.2
+   },
+   "pcb3": {
+    "I-AUROC": 75.9,
+    "I-AP": 78.7,
+    "I-F1max": 71.7,
+    "P-AUROC": 91.8,
+    "P-AP": 27.7,
+    "P-F1max": 31.8,
+    "P-AUPRO": 79.7
+   },
+   "pcb4": {
+    "I-AUROC": 97.3,
+    "I-AP": 96.8,
+    "I-F1max": 93.6,
+    "P-AUROC": 95.7,
+    "P-AP": 30.4,
+    "P-F1max": 35.7,
+    "P-AUPRO": 90.1
+   },
+   "pipe_fryum": {
+    "I-AUROC": 99.8,
+    "I-AP": 99.8,
+    "I-F1max": 98.5,
+    "P-AUROC": 99.1,
+    "P-AP": 59.7,
+    "P-F1max": 63.4,
+    "P-AUPRO": 97.8
+   }
+  },
+  "avg": {
+   "I-AUROC": 89.1,
+   "I-AP": 91.1,
+   "I-F1max": 85.6,
+   "P-AUROC": 96.8,
+   "P-AP": 38.7,
+   "P-F1max": 44.2,
+   "P-AUPRO": 90.5
+  }
+ },
+ "visa|1|30": {
+  "per_class": {
+   "candle": {
+    "I-AUROC": 91.2,
+    "I-AP": 92.8,
+    "I-F1max": 87.0,
+    "P-AUROC": 98.9,
+    "P-AP": 24.6,
+    "P-F1max": 38.8,
+    "P-AUPRO": 97.1
+   },
+   "capsules": {
+    "I-AUROC": 93.9,
+    "I-AP": 96.6,
+    "I-F1max": 89.7,
+    "P-AUROC": 96.6,
+    "P-AP": 29.3,
+    "P-F1max": 36.6,
+    "P-AUPRO": 92.3
+   },
+   "cashew": {
+    "I-AUROC": 96.9,
+    "I-AP": 98.5,
+    "I-F1max": 93.1,
+    "P-AUROC": 93.8,
+    "P-AP": 47.7,
+    "P-F1max": 54.2,
+    "P-AUPRO": 91.7
+   },
+   "chewinggum": {
+    "I-AUROC": 98.2,
+    "I-AP": 99.1,
+    "I-F1max": 96.0,
+    "P-AUROC": 99.7,
+    "P-AP": 81.3,
+    "P-F1max": 75.8,
+    "P-AUPRO": 96.1
+   },
+   "fryum": {
+    "I-AUROC": 96.3,
+    "I-AP": 98.5,
+    "I-F1max": 93.3,
+    "P-AUROC": 96.7,
+    "P-AP": 41.4,
+    "P-F1max": 46.1,
+    "P-AUPRO": 90.3
+   },
+   "macaroni1": {
+    "I-AUROC": 92.9,
+    "I-AP": 94.2,
+    "I-F1max": 85.7,
+    "P-AUROC": 99.0,
+    "P-AP": 29.2,
+    "P-F1max": 35.2,
+    "P-AUPRO": 94.2
+   },
+   "macaroni2": {
+    "I-AUROC": 73.7,
+    "I-AP": 79.3,
+    "I-F1max": 70.0,
+    "P-AUROC": 98.8,
+    "P-AP": 14.5,
+    "P-F1max": 25.9,
+    "P-AUPRO": 91.3
+   },
+   "pcb1": {
+    "I-AUROC": 93.0,
+    "I-AP": 92.2,
+    "I-F1max": 86.8,
+    "P-AUROC": 98.3,
+    "P-AP": 57.1,
+    "P-F1max": 58.2,
+    "P-AUPRO": 90.2
+   },
+   "pcb2": {
+    "I-AUROC": 82.0,
+    "I-AP": 84.5,
+    "I-F1max": 75.0,
+    "P-AUROC": 94.9,
+    "P-AP": 18.5,
+    "P-F1max": 28.5,
+    "P-AUPRO": 82.3
+   },
+   "pcb3": {
+    "I-AUROC": 78.4,
+    "I-AP": 81.1,
+    "I-F1max": 74.5,
+    "P-AUROC": 91.9,
+    "P-AP": 29.9,
+    "P-F1max": 36.8,
+    "P-AUPRO": 80.6
+   },
+   "pcb4": {
+    "I-AUROC": 90.9,
+    "I-AP": 92.7,
+    "I-F1max": 83.8,
+    "P-AUROC": 95.9,
+    "P-AP": 38.2,
+    "P-F1max": 41.6,
+    "P-AUPRO": 89.0
+   },
+   "pipe_fryum": {
+    "I-AUROC": 99.5,
+    "I-AP": 99.6,
+    "I-F1max": 98.5,
+    "P-AUROC": 99.1,
+    "P-AP": 61.4,
+    "P-F1max": 64.4,
+    "P-AUPRO": 98.4
+   }
+  },
+  "avg": {
+   "I-AUROC": 90.6,
+   "I-AP": 92.4,
+   "I-F1max": 86.1,
+   "P-AUROC": 97.0,
+   "P-AP": 39.4,
+   "P-F1max": 45.2,
+   "P-AUPRO": 91.1
+  }
+ },
+ "visa|2|10": {
+  "per_class": {
+   "candle": {
+    "I-AUROC": 94.0,
+    "I-AP": 94.6,
+    "I-F1max": 88.4,
+    "P-AUROC": 98.9,
+    "P-AP": 23.7,
+    "P-F1max": 38.0,
+    "P-AUPRO": 97.2
+   },
+   "capsules": {
+    "I-AUROC": 95.2,
+    "I-AP": 96.9,
+    "I-F1max": 92.5,
+    "P-AUROC": 97.0,
+    "P-AP": 31.6,
+    "P-F1max": 37.7,
+    "P-AUPRO": 93.5
+   },
+   "cashew": {
+    "I-AUROC": 96.2,
+    "I-AP": 98.3,
+    "I-F1max": 94.1,
+    "P-AUROC": 93.6,
+    "P-AP": 45.7,
+    "P-F1max": 52.6,
+    "P-AUPRO": 90.8
+   },
+   "chewinggum": {
+    "I-AUROC": 98.5,
+    "I-AP": 99.4,
+    "I-F1max": 97.5,
+    "P-AUROC": 99.7,
+    "P-AP": 81.8,
+    "P-F1max": 76.6,
+    "P-AUPRO": 96.1
+   },
+   "fryum": {
+    "I-AUROC": 96.2,
+    "I-AP": 98.4,
+    "I-F1max": 93.5,
+    "P-AUROC": 96.8,
+    "P-AP": 40.4,
+    "P-F1max": 44.9,
+    "P-AUPRO": 90.4
+   },
+   "macaroni1": {
+    "I-AUROC": 91.8,
+    "I-AP": 93.5,
+    "I-F1max": 85.2,
+    "P-AUROC": 98.9,
+    "P-AP": 25.8,
+    "P-F1max": 32.2,
+    "P-AUPRO": 93.6
+   },
+   "macaroni2": {
+    "I-AUROC": 79.7,
+    "I-AP": 84.2,
+    "I-F1max": 72.8,
+    "P-AUROC": 99.1,
+    "P-AP": 15.6,
+    "P-F1max": 27.2,
+    "P-AUPRO": 93.4
+   },
+   "pcb1": {
+    "I-AUROC": 93.6,
+    "I-AP": 92.4,
+    "I-F1max": 87.9,
+    "P-AUROC": 98.5,
+    "P-AP": 61.2,
+    "P-F1max": 61.4,
+    "P-AUPRO": 91.0
+   },
+   "pcb2": {
+    "I-AUROC": 88.8,
+    "I-AP": 90.4,
+    "I-F1max": 81.7,
+    "P-AUROC": 95.1,
+    "P-AP": 21.4,
+    "P-F1max": 31.3,
+    "P-AUPRO": 83.3
+   },
+   "pcb3": {
+    "I-AUROC": 85.3,
+    "I-AP": 87.0,
+    "I-F1max": 77.1,
+    "P-AUROC": 92.1,
+    "P-AP": 32.5,
+    "P-F1max": 38.0,
+    "P-AUPRO": 81.6
+   },
+   "pcb4": {
+    "I-AUROC": 99.1,
+    "I-AP": 98.7,
+    "I-F1max": 96.1,
+    "P-AUROC": 96.6,
+    "P-AP": 38.9,
+    "P-F1max": 42.2,
+    "P-AUPRO": 93.1
+   },
+   "pipe_fryum": {
+    "I-AUROC": 99.6,
+    "I-AP": 99.7,
+    "I-F1max": 98.5,
+    "P-AUROC": 99.3,
+    "P-AP": 62.1,
+    "P-F1max": 64.3,
+    "P-AUPRO": 98.2
+   }
+  },
+  "avg": {
+   "I-AUROC": 93.2,
+   "I-AP": 94.4,
+   "I-F1max": 88.8,
+   "P-AUROC": 97.1,
+   "P-AP": 40.0,
+   "P-F1max": 45.6,
+   "P-AUPRO": 91.8
+  }
+ },
+ "visa|2|20": {
+  "per_class": {
+   "candle": {
+    "I-AUROC": 94.7,
+    "I-AP": 94.8,
+    "I-F1max": 88.3,
+    "P-AUROC": 98.9,
+    "P-AP": 23.5,
+    "P-F1max": 37.2,
+    "P-AUPRO": 97.3
+   },
+   "capsules": {
+    "I-AUROC": 93.5,
+    "I-AP": 96.2,
+    "I-F1max": 91.1,
+    "P-AUROC": 97.8,
+    "P-AP": 35.2,
+    "P-F1max": 40.3,
+    "P-AUPRO": 91.3
+   },
+   "cashew": {
+    "I-AUROC": 95.7,
+    "I-AP": 98.0,
+    "I-F1max": 92.6,
+    "P-AUROC": 92.8,
+    "P-AP": 45.1,
+    "P-F1max": 52.8,
+    "P-AUPRO": 90.7
+   },
+   "chewinggum": {
+    "I-AUROC": 98.5,
+    "I-AP": 99.3,
+    "I-F1max": 96.5,
+    "P-AUROC": 99.6,
+    "P-AP": 82.4,
+    "P-F1max": 77.0,
+    "P-AUPRO": 95.4
+   },
+   "fryum": {
+    "I-AUROC": 96.7,
+    "I-AP": 98.5,
+    "I-F1max": 93.7,
+    "P-AUROC": 96.9,
+    "P-AP": 41.6,
+    "P-F1max": 45.6,
+    "P-AUPRO": 90.8
+   },
+   "macaroni1": {
+    "I-AUROC": 90.8,
+    "I-AP": 92.2,
+    "I-F1max": 83.2,
+    "P-AUROC": 98.9,
+    "P-AP": 28.1,
+    "P-F1max": 36.0,
+    "P-AUPRO": 93.6
+   },
+   "macaroni2": {
+    "I-AUROC": 79.8,
+    "I-AP": 82.7,
+    "I-F1max": 75.7,
+    "P-AUROC": 98.7,
+    "P-AP": 15.7,
+    "P-F1max": 25.9,
+    "P-AUPRO": 92.7
+   },
+   "pcb1": {
+    "I-AUROC": 88.7,
+    "I-AP": 88.3,
+    "I-F1max": 80.8,
+    "P-AUROC": 98.7,
+    "P-AP": 73.5,
+    "P-F1max": 71.1,
+    "P-AUPRO": 87.8
+   },
+   "pcb2": {
+    "I-AUROC": 82.4,
+    "I-AP": 85.7,
+    "I-F1max": 75.9,
+    "P-AUROC": 95.5,
+    "P-AP": 21.2,
+    "P-F1max": 30.7,
+    "P-AUPRO": 83.5
+   },
+   "pcb3": {
+    "I-AUROC": 84.4,
+    "I-AP": 86.2,
+    "I-F1max": 78.4,
+    "P-AUROC": 92.2,
+    "P-AP": 34.8,
+    "P-F1max": 39.8,
+    "P-AUPRO": 82.0
+   },
+   "pcb4": {
+    "I-AUROC": 97.8,
+    "I-AP": 97.3,
+    "I-F1max": 93.0,
+    "P-AUROC": 96.2,
+    "P-AP": 33.5,
+    "P-F1max": 38.0,
+    "P-AUPRO": 91.5
+   },
+   "pipe_fryum": {
+    "I-AUROC": 99.7,
+    "I-AP": 99.7,
+    "I-F1max": 98.5,
+    "P-AUROC": 99.2,
+    "P-AP": 61.6,
+    "P-F1max": 64.4,
+    "P-AUPRO": 98.1
+   }
+  },
+  "avg": {
+   "I-AUROC": 91.9,
+   "I-AP": 93.2,
+   "I-F1max": 87.3,
+   "P-AUROC": 97.1,
+   "P-AP": 41.4,
+   "P-F1max": 46.5,
+   "P-AUPRO": 91.2
+  }
+ },
+ "visa|2|30": {
+  "per_class": {
+   "candle": {
+    "I-AUROC": 95.0,
+    "I-AP": 95.4,
+    "I-F1max": 90.1,
+    "P-AUROC": 98.9,
+    "P-AP": 25.3,
+    "P-F1max": 38.8,
+    "P-AUPRO": 97.3
+   },
+   "capsules": {
+    "I-AUROC": 95.1,
+    "I-AP": 97.2,
+    "I-F1max": 92.3,
+    "P-AUROC": 97.3,
+    "P-AP": 32.0,
+    "P-F1max": 39.3,
+    "P-AUPRO": 93.6
+   },
+   "cashew": {
+    "I-AUROC": 96.1,
+    "I-AP": 98.2,
+    "I-F1max": 92.8,
+    "P-AUROC": 94.3,
+    "P-AP": 48.9,
+    "P-F1max": 55.2,
+    "P-AUPRO": 91.0
+   },
+   "chewinggum": {
+    "I-AUROC": 98.6,
+    "I-AP": 99.3,
+    "I-F1max": 96.0,
+    "P-AUROC": 99.6,
+    "P-AP": 81.8,
+    "P-F1max": 76.4,
+    "P-AUPRO": 95.8
+   },
+   "fryum": {
+    "I-AUROC": 96.6,
+    "I-AP": 98.5,
+    "I-F1max": 93.6,
+    "P-AUROC": 97.0,
+    "P-AP": 44.0,
+    "P-F1max": 48.1,
+    "P-AUPRO": 90.8
+   },
+   "macaroni1": {
+    "I-AUROC": 91.9,
+    "I-AP": 93.5,
+    "I-F1max": 85.4,
+    "P-AUROC": 99.0,
+    "P-AP": 25.9,
+    "P-F1max": 32.0,
+    "P-AUPRO": 94.0
+   },
+   "macaroni2": {
+    "I-AUROC": 72.5,
+    "I-AP": 78.8,
+    "I-F1max": 68.9,
+    "P-AUROC": 98.8,
+    "P-AP": 14.4,
+    "P-F1max": 25.5,
+    "P-AUPRO": 91.6
+   },
+   "pcb1": {
+    "I-AUROC": 93.6,
+    "I-AP": 92.2,
+    "I-F1max": 87.8,
+    "P-AUROC": 98.5,
+    "P-AP": 61.8,
+    "P-F1max": 61.4,
+    "P-AUPRO": 90.3
+   },
+   "pcb2": {
+    "I-AUROC": 84.3,
+    "I-AP": 86.0,
+    "I-F1max": 77.2,
+    "P-AUROC": 95.2,
+    "P-AP": 20.6,
+    "P-F1max": 31.0,
+    "P-AUPRO": 83.7
+   },
+   "pcb3": {
+    "I-AUROC": 81.8,
+    "I-AP": 83.1,
+    "I-F1max": 77.9,
+    "P-AUROC": 92.1,
+    "P-AP": 33.0,
+    "P-F1max": 39.7,
+    "P-AUPRO": 80.8
+   },
+   "pcb4": {
+    "I-AUROC": 96.6,
+    "I-AP": 96.9,
+    "I-F1max": 91.1,
+    "P-AUROC": 96.4,
+    "P-AP": 42.1,
+    "P-F1max": 45.4,
+    "P-AUPRO": 91.4
+   },
+   "pipe_fryum": {
+    "I-AUROC": 99.5,
+    "I-AP": 99.6,
+    "I-F1max": 97.6,
+    "P-AUROC": 99.1,
+    "P-AP": 62.0,
+    "P-F1max": 65.3,
+    "P-AUPRO": 98.3
+   }
+  },
+  "avg": {
+   "I-AUROC": 91.8,
+   "I-AP": 93.2,
+   "I-F1max": 87.6,
+   "P-AUROC": 97.2,
+   "P-AP": 41.0,
+   "P-F1max": 46.5,
+   "P-AUPRO": 91.5
+  }
+ },
+ "visa|4|10": {
+  "per_class": {
+   "candle": {
+    "I-AUROC": 95.7,
+    "I-AP": 95.5,
+    "I-F1max": 89.1,
+    "P-AUROC": 98.9,
+    "P-AP": 23.2,
+    "P-F1max": 37.7,
+    "P-AUPRO": 97.4
+   },
+   "capsules": {
+    "I-AUROC": 95.8,
+    "I-AP": 97.2,
+    "I-F1max": 94.2,
+    "P-AUROC": 97.3,
+    "P-AP": 33.3,
+    "P-F1max": 39.1,
+    "P-AUPRO": 93.8
+   },
+   "cashew": {
+    "I-AUROC": 95.9,
+    "I-AP": 98.2,
+    "I-F1max": 94.0,
+    "P-AUROC": 93.8,
+    "P-AP": 46.0,
+    "P-F1max": 53.7,
+    "P-AUPRO": 91.3
+   },
+   "chewinggum": {
+    "I-AUROC": 98.7,
+    "I-AP": 99.4,
+    "I-F1max": 97.0,
+    "P-AUROC": 99.6,
+    "P-AP": 81.9,
+    "P-F1max": 76.7,
+    "P-AUPRO": 95.6
+   },
+   "fryum": {
+    "I-AUROC": 96.8,
+    "I-AP": 98.6,
+    "I-F1max": 94.4,
+    "P-AUROC": 96.8,
+    "P-AP": 41.0,
+    "P-F1max": 44.9,
+    "P-AUPRO": 90.8
+   },
+   "macaroni1": {
+    "I-AUROC": 92.1,
+    "I-AP": 93.6,
+    "I-F1max": 85.1,
+    "P-AUROC": 98.9,
+    "P-AP": 25.3,
+    "P-F1max": 32.3,
+    "P-AUPRO": 93.8
+   },
+   "macaroni2": {
+    "I-AUROC": 78.7,
+    "I-AP": 83.6,
+    "I-F1max": 71.5,
+    "P-AUROC": 99.1,
+    "P-AP": 16.4,
+    "P-F1max": 27.7,
+    "P-AUPRO": 93.3
+   },
+   "pcb1": {
+    "I-AUROC": 93.7,
+    "I-AP": 92.5,
+    "I-F1max": 86.8,
+    "P-AUROC": 98.6,
+    "P-AP": 64.2,
+    "P-F1max": 63.9,
+    "P-AUPRO": 90.9
+   },
+   "pcb2": {
+    "I-AUROC": 88.5,
+    "I-AP": 89.9,
+    "I-F1max": 82.0,
+    "P-AUROC": 95.7,
+    "P-AP": 23.4,
+    "P-F1max": 33.3,
+    "P-AUPRO": 84.7
+   },
+   "pcb3": {
+    "I-AUROC": 85.3,
+    "I-AP": 87.3,
+    "I-F1max": 77.8,
+    "P-AUROC": 92.4,
+    "P-AP": 36.1,
+    "P-F1max": 42.9,
+    "P-AUPRO": 82.5
+   },
+   "pcb4": {
+    "I-AUROC": 99.0,
+    "I-AP": 98.8,
+    "I-F1max": 95.6,
+    "P-AUROC": 96.8,
+    "P-AP": 39.6,
+    "P-F1max": 42.4,
+    "P-AUPRO": 93.6
+   },
+   "pipe_fryum": {
+    "I-AUROC": 99.7,
+    "I-AP": 99.7,
+    "I-F1max": 98.5,
+    "P-AUROC": 99.3,
+    "P-AP": 62.9,
+    "P-F1max": 65.3,
+    "P-AUPRO": 98.3
+   }
+  },
+  "avg": {
+   "I-AUROC": 93.3,
+   "I-AP": 94.5,
+   "I-F1max": 88.8,
+   "P-AUROC": 97.3,
+   "P-AP": 41.1,
+   "P-F1max": 46.7,
+   "P-AUPRO": 92.2
+  }
+ },
+ "visa|4|20": {
+  "per_class": {
+   "candle": {
+    "I-AUROC": 95.6,
+    "I-AP": 95.2,
+    "I-F1max": 89.1,
+    "P-AUROC": 98.9,
+    "P-AP": 23.9,
+    "P-F1max": 37.4,
+    "P-AUPRO": 97.4
+   },
+   "capsules": {
+    "I-AUROC": 94.8,
+    "I-AP": 96.7,
+    "I-F1max": 91.9,
+    "P-AUROC": 97.8,
+    "P-AP": 35.4,
+    "P-F1max": 40.2,
+    "P-AUPRO": 92.6
+   },
+   "cashew": {
+    "I-AUROC": 96.1,
+    "I-AP": 98.2,
+    "I-F1max": 93.8,
+    "P-AUROC": 93.2,
+    "P-AP": 44.1,
+    "P-F1max": 52.5,
+    "P-AUPRO": 90.6
+   },
+   "chewinggum": {
+    "I-AUROC": 98.2,
+    "I-AP": 99.2,
+    "I-F1max": 95.8,
+    "P-AUROC": 99.6,
+    "P-AP": 82.7,
+    "P-F1max": 77.2,
+    "P-AUPRO": 95.3
+   },
+   "fryum": {
+    "I-AUROC": 97.3,
+    "I-AP": 98.8,
+    "I-F1max": 95.1,
+    "P-AUROC": 97.0,
+    "P-AP": 42.8,
+    "P-F1max": 46.6,
+    "P-AUPRO": 91.2
+   },
+   "macaroni1": {
+    "I-AUROC": 93.7,
+    "I-AP": 95.0,
+    "I-F1max": 86.9,
+    "P-AUROC": 99.0,
+    "P-AP": 28.9,
+    "P-F1max": 35.2,
+    "P-AUPRO": 94.0
+   },
+   "macaroni2": {
+    "I-AUROC": 82.8,
+    "I-AP": 86.1,
+    "I-F1max": 75.6,
+    "P-AUROC": 99.2,
+    "P-AP": 17.0,
+    "P-F1max": 27.3,
+    "P-AUPRO": 93.5
+   },
+   "pcb1": {
+    "I-AUROC": 89.1,
+    "I-AP": 88.8,
+    "I-F1max": 82.1,
+    "P-AUROC": 98.7,
+    "P-AP": 74.3,
+    "P-F1max": 71.7,
+    "P-AUPRO": 88.4
+   },
+   "pcb2": {
+    "I-AUROC": 87.0,
+    "I-AP": 88.8,
+    "I-F1max": 79.5,
+    "P-AUROC": 95.5,
+    "P-AP": 23.0,
+    "P-F1max": 32.9,
+    "P-AUPRO": 85.0
+   },
+   "pcb3": {
+    "I-AUROC": 86.0,
+    "I-AP": 87.3,
+    "I-F1max": 80.2,
+    "P-AUROC": 92.4,
+    "P-AP": 37.3,
+    "P-F1max": 43.3,
+    "P-AUPRO": 82.5
+   },
+   "pcb4": {
+    "I-AUROC": 98.4,
+    "I-AP": 98.0,
+    "I-F1max": 95.1,
+    "P-AUROC": 96.7,
+    "P-AP": 36.5,
+    "P-F1max": 40.5,
+    "P-AUPRO": 92.8
+   },
+   "pipe_fryum": {
+    "I-AUROC": 99.6,
+    "I-AP": 99.7,
+    "I-F1max": 98.5,
+    "P-AUROC": 99.3,
+    "P-AP": 63.1,
+    "P-F1max": 65.3,
+    "P-AUPRO": 98.2
+   }
+  },
+  "avg": {
+   "I-AUROC": 93.2,
+   "I-AP": 94.3,
+   "I-F1max": 88.6,
+   "P-AUROC": 97.3,
+   "P-AP": 42.4,
+   "P-F1max": 47.5,
+   "P-AUPRO": 91.8
+  }
+ },
+ "visa|4|30": {
+  "per_class": {
+   "candle": {
+    "I-AUROC": 95.6,
+    "I-AP": 95.7,
+    "I-F1max": 91.0,
+    "P-AUROC": 98.9,
+    "P-AP": 24.7,
+    "P-F1max": 38.3,
+    "P-AUPRO": 97.4
+   },
+   "capsules": {
+    "I-AUROC": 95.2,
+    "I-AP": 97.2,
+    "I-F1max": 92.5,
+    "P-AUROC": 97.8,
+    "P-AP": 33.6,
+    "P-F1max": 40.2,
+    "P-AUPRO": 94.1
+   },
+   "cashew": {
+    "I-AUROC": 96.1,
+    "I-AP": 98.2,
+    "I-F1max": 93.3,
+    "P-AUROC": 94.3,
+    "P-AP": 47.3,
+    "P-F1max": 55.0,
+    "P-AUPRO": 91.0
+   },
+   "chewinggum": {
+    "I-AUROC": 98.7,
+    "I-AP": 99.4,
+    "I-F1max": 96.6,
+    "P-AUROC": 99.6,
+    "P-AP": 81.3,
+    "P-F1max": 76.2,
+    "P-AUPRO": 95.4
+   },
+   "fryum": {
+    "I-AUROC": 97.3,
+    "I-AP": 98.8,
+    "I-F1max": 95.3,
+    "P-AUROC": 97.0,
+    "P-AP": 43.3,
+    "P-F1max": 47.3,
+    "P-AUPRO": 91.2
+   },
+   "macaroni1": {
+    "I-AUROC": 92.1,
+    "I-AP": 93.7,
+    "I-F1max": 86.3,
+    "P-AUROC": 99.0,
+    "P-AP": 28.9,
+    "P-F1max": 34.7,
+    "P-AUPRO": 94.0
+   },
+   "macaroni2": {
+    "I-AUROC": 77.9,
+    "I-AP": 82.7,
+    "I-F1max": 71.2,
+    "P-AUROC": 99.0,
+    "P-AP": 15.9,
+    "P-F1max": 27.4,
+    "P-AUPRO": 93.1
+   },
+   "pcb1": {
+    "I-AUROC": 94.1,
+    "I-AP": 92.4,
+    "I-F1max": 87.0,
+    "P-AUROC": 98.6,
+    "P-AP": 65.0,
+    "P-F1max": 64.1,
+    "P-AUPRO": 90.5
+   },
+   "pcb2": {
+    "I-AUROC": 85.1,
+    "I-AP": 87.2,
+    "I-F1max": 76.9,
+    "P-AUROC": 95.6,
+    "P-AP": 23.1,
+    "P-F1max": 32.6,
+    "P-AUPRO": 85.5
+   },
+   "pcb3": {
+    "I-AUROC": 83.5,
+    "I-AP": 85.9,
+    "I-F1max": 76.8,
+    "P-AUROC": 92.3,
+    "P-AP": 36.3,
+    "P-F1max": 42.6,
+    "P-AUPRO": 82.2
+   },
+   "pcb4": {
+    "I-AUROC": 98.9,
+    "I-AP": 98.5,
+    "I-F1max": 96.0,
+    "P-AUROC": 96.9,
+    "P-AP": 44.5,
+    "P-F1max": 47.7,
+    "P-AUPRO": 93.3
+   },
+   "pipe_fryum": {
+    "I-AUROC": 99.7,
+    "I-AP": 99.7,
+    "I-F1max": 98.0,
+    "P-AUROC": 99.3,
+    "P-AP": 62.1,
+    "P-F1max": 65.5,
+    "P-AUPRO": 98.2
+   }
+  },
+  "avg": {
+   "I-AUROC": 92.8,
+   "I-AP": 94.1,
+   "I-F1max": 88.4,
+   "P-AUROC": 97.4,
+   "P-AP": 42.2,
+   "P-F1max": 47.6,
+   "P-AUPRO": 92.1
+  }
+ }
+}
