@@ -1,0 +1,13 @@
+$ python eval_protocol.py --ref_dir <TMP>/ref --query_dir <TMP>/query --out_dir <TMP>/o1 --category bottle --shots 2 --seed 0 --device cuda:3 --img_size 518 --ckpt_root adaptclip_checkpoints --weights visa
+PASS scores.csv has 10 rows (expected 10)
+PASS all scores finite
+PASS one map per query
+PASS map float16 and finite, shape (518, 518)
+PASS run_info.json complete
+PASS mean anomalous score 0.4246 > mean normal score 0.2515
+$ python eval_protocol.py --ref_dir <TMP>/ref --query_dir <TMP>/query --out_dir <TMP>/o2 --category bottle --shots 2 --seed 0 --device cuda:3 --img_size 518 --ckpt_root adaptclip_checkpoints --weights visa
+PASS determinism: identical scores for the same seed run twice
+$ python eval_protocol.py --ref_dir <TMP>/ref --query_dir <TMP>/query --out_dir <TMP>/z --category bottle --shots 0 --seed 0 --device cuda:3 --img_size 518 --ckpt_root adaptclip_checkpoints --weights visa
+PASS zero-shot run: 10 finite scores
+PASS zero-shot: mean anomalous score > mean normal score
+SMOKE TEST PASSED
