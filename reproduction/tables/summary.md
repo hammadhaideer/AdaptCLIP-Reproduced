@@ -1,4 +1,4 @@
-| Dataset | Metric | Shots | Paper | Mine (mean ± std over seeds) | Diff |
+| Dataset | Metric | Shots | Paper | Reproduced (mean ± std over seeds) | Diff |
 |---|---|---|---|---|---|
 | MVTec AD | I-AUROC | 0 | 93.5 | 93.5 | +0.00 |
 | MVTec AD | P-AUPR | 0 | 38.3 | 38.3 | +0.00 |

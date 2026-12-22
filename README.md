@@ -1,5 +1,5 @@
 <h1 align="center">AdaptCLIP-Reproduced</h1>
-<h3 align="center">A reproduction of "AdaptCLIP: Adapting CLIP for Universal Visual Anomaly Detection" (AAAI 2026)</h3>
+<h3 align="center">Reproduced: "AdaptCLIP: Adapting CLIP for Universal Visual Anomaly Detection" (AAAI 2026)</h3>
 
 <p align="center">
   <a href="https://ojs.aaai.org/index.php/AAAI/article/view/42404"><img src="https://img.shields.io/badge/AAAI-2026-blue.svg" alt="AAAI 2026"></a>
@@ -24,7 +24,7 @@ This repository is a **fork of the authors' official code** ([gaobb/AdaptCLIP](h
 AdaptCLIP keeps a frozen CLIP ViT-L/14@336px and adds three small adapters: a *visual* adapter, a *textual* adapter and a *prompt-query* adapter. The first two are used for zero-shot detection; with a few normal images as prompts, the prompt-query adapter compares the query with aligned prompt patches (context plus residual) and its prediction is averaged with the other two. One model is trained on one industrial dataset and then applied, without further training, to every other dataset. Only the evaluation protocol of the paper is reproduced here: the released checkpoints are evaluated, nothing is re-trained.
 
 ## Reproduction summary
-| Dataset | Metric | Shots | Paper | Mine (mean ± std over seeds) | Diff |
+| Dataset | Metric | Shots | Paper | Reproduced (mean ± std over seeds) | Diff |
 |---|---|---|---|---|---|
 | MVTec AD | I-AUROC | 0 | 93.5 | 93.5 | +0.00 |
 | MVTec AD | P-AUPR | 0 | 38.3 | 38.3 | +0.00 |
@@ -44,7 +44,7 @@ AdaptCLIP keeps a frozen CLIP ViT-L/14@336px and adds three small adapters: a *v
 | VisA | P-AUPR | 4 | 41.8 | 41.90 ± 0.57 | +0.10 |
 
 
-Paper: AAAI 2026 Tab. 1 (image AUROC) and Tab. 2 (pixel AUPR), 1-decimal values. Mine: released adapters, 1-decimal values printed by the authors' evaluation code, averaged over seeds 10/20/30 (few-shot) or one run, seed 10 (zero-shot). The largest deviation is +0.20 (VisA zero-shot image AUROC); every other cell is within ±0.13.
+Paper: AAAI 2026 Tab. 1 (image AUROC) and Tab. 2 (pixel AUPR), 1-decimal values. Reproduced: released adapters, 1-decimal values printed by the authors' evaluation code, averaged over seeds 10/20/30 (few-shot) or one run, seed 10 (zero-shot). The largest deviation is +0.20 (VisA zero-shot image AUROC); every other cell is within ±0.13.
 
 
 Per-category numbers, run records and every deviation from the paper's setup are in [`reproduction/REPRODUCTION.md`](reproduction/REPRODUCTION.md).
