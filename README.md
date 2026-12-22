@@ -96,6 +96,23 @@ python reproduction/scripts/make_figure.py
 ```
 aggregate the logs into `reproduction/tables/summary.csv` and `figures/results.png`.
 
+## Common evaluation interface
+`eval_protocol.py` scores any folder of query images with the frozen released AdaptCLIP adapters:
+```
+python eval_protocol.py --ref_dir <ref folder> --query_dir <query folder> --out_dir <out folder> \
+    --category <name> --shots 1 --seed 10 --device cuda:0 --img_size 518
+```
+`--shots 0` is zero-shot (visual + textual adapters, `--ref_dir` ignored); `--shots K` uses K reference images from `--ref_dir` (drawn with the seed if the folder holds more) through the prompt-query adapter, as in the paper. `--category` is accepted for the common interface and unused (AdaptCLIP's prompts take no class name). `--weights {mvtec,visa}` selects the released adapters (default `mvtec`; use `visa` when you evaluate on MVTec AD) and `--ckpt_root` points to the checkpoint folder (see "Prepare pretrained checkpoints"). Queries are scored independently, so the order does not matter; labels and masks are never read. The inference logic is transcribed from the authors' `test.py` for a folder input; its output was not compared number-by-number with `test.py` on identical inputs, only checked by the tests below.
+
+Output listing:
+```
+out/
+├── scores.csv      filename,image_score   (higher = more anomalous)
+├── maps/<stem>.npy float16 anomaly map, 518x518, higher = more anomalous
+└── run_info.json   method, official repo + commit, checkpoint SHA-256, image size, shots, seed, torch/cuda versions, wall-clock time
+```
+Pixel maps: **yes**. Tests: `python tests/smoke_test.py --mvtec <MVTec AD root>` (1 category, 2 reference images, 10 queries, finite scores, anomalous > normal on average for 2-shot and 0-shot, same seed twice gives identical scores); the committed log is [logs/smoke_test.log](logs/smoke_test.log).
+
 ## Citation:
 If you found AdaptCLIP useful, please cite the original paper (this repository only reproduces it):
 ```
