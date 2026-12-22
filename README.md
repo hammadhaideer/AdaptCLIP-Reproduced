@@ -9,6 +9,8 @@
   <img src="https://img.shields.io/badge/status-reproduced-brightgreen.svg" alt="status">
 </p>
 
+> **This is a REPRODUCTION (AdaptCLIP, reproduced).** It is not the authors' repository and not the original paper's release; it re-runs the paper's protocol and reports paper-vs-reproduced numbers.
+
 This repository is a **fork of the authors' official code** ([gaobb/AdaptCLIP](https://github.com/gaobb/AdaptCLIP), GPL-2.0). All model code, training code and pretrained adapters belong to the original authors; their untouched README is kept as [`README_original.md`](README_original.md). Everything added by this reproduction lives in [`reproduction/`](reproduction/).
 
 <p align="center">
