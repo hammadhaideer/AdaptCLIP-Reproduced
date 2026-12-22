@@ -14,3 +14,6 @@ text_json/
 taiji/
 pointad/
 *.pyc
+
+# keep reproduction figures (tracked)
+!reproduction/figures/*.png
